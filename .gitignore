@@ -1,0 +1,19 @@
+# Node / backend
+node_modules/
+dist/
+.env
+
+# Android
+android-app/.gradle/
+android-app/*/build/
+android-app/local.properties
+android-app/.idea/
+*.iml
+android-app/captures/
+
+# Web
+web-client/node_modules/
+web-client/dist/
+
+# Système
+.DS_Store

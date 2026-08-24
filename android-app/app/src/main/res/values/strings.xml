@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Assistance Distante</string>
+
+    <!-- À adapter à votre déploiement -->
+    <string name="signaling_url">wss://backend.example.com/signaling</string>
+    <string name="backend_base_url">https://backend.example.com</string>
+
+    <string name="your_device_id_label">Votre identifiant</string>
+    <string name="not_registered_yet">Non enregistré</string>
+    <string name="status_connected">Statut : Connecté</string>
+    <string name="status_disconnected">Statut : Déconnecté</string>
+    <string name="enable_accessibility_service">Activer le contrôle tactile (Réglages)</string>
+
+    <string name="connection_request_message">%1$s souhaite accéder à votre écran.</string>
+    <string name="accept_with_touch_control">Accepter avec contrôle tactile</string>
+    <string name="accept_view_only">Accepter en lecture seule</string>
+    <string name="refuse">Refuser</string>
+
+    <string name="notification_channel_name">Partage d\'écran</string>
+    <string name="screen_sharing_active_title">Partage d\'écran actif</string>
+    <string name="screen_sharing_active_text">Votre écran est actuellement partagé</string>
+    <string name="stop_sharing">Arrêter</string>
+
+    <string name="accessibility_service_description">Permet d\'exécuter les gestes (appui, glissement) demandés par la personne à qui vous avez explicitement autorisé le contrôle tactile pendant une session d\'assistance active. Ce service ne lit jamais le contenu de votre écran.</string>
+</resources>

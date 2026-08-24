@@ -1,0 +1,58 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.remoteaccess.controlled'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.remoteaccess.controlled"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "0.1.0-mvp"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.12.0'
+
+    // WebRTC officiel (build maintenu par GetStream, largement utilisé en prod)
+    implementation 'io.getstream:stream-webrtc-android:1.1.2'
+
+    // Client WebSocket pour la signalisation
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+
+    // Sérialisation JSON légère des messages de signalisation
+    implementation 'org.json:json:20240303'
+
+    // Coroutines pour la gestion asynchrone (connexion, cycle de vie de session)
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1'
+
+    // Stockage sécurisé du token d'appareil
+    implementation 'androidx.security:security-crypto:1.1.0-alpha06'
+}
